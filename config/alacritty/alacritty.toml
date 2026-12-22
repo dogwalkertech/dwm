@@ -1,0 +1,36 @@
+# Alacritty Configuration
+
+[general]
+import = [ "~/.config/alacritty/Nordic.toml", ]
+live_config_reload = true
+
+[window]
+padding         = { x = 3, y = 3 }
+dynamic_padding = true
+opacity         = 0.9
+blur            = true
+title           = "Alacritty"
+
+[font]
+normal      = { family = "JetBrainsMono Nerd Font", style = "Regular" }
+bold        = { family = "JetBrainsMono Nerd Font", style = "Bold" }
+italic      = { family = "JetBrainsMono Nerd Font", style = "Italic" }
+bold_italic = { family = "JetBrainsMono Nerd Font", style = "Bold_Italic" }
+size = 16
+
+[env]
+TERM = "xterm-256color"
+
+[colors]
+draw_bold_text_with_bright_colors = true
+
+[selection]
+save_to_clipboard = true
+
+[cursor]
+style          = { shape = "Beam", blinking = "On" }
+blink_interval = 500 # Cursor blinking interval in milliseconds.
+
+[mouse]
+hide_when_typing = true
+bindings         = [ { mouse = "Right", mods = "Control", action = "Paste" }, ] 
