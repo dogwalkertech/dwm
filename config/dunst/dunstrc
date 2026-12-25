@@ -39,7 +39,7 @@
     sort               = yes
 
     ### Text ###
-    font                 = MesloLGS Nerd Font Mono 10
+    font                 = JetBrainsMono Nerd Font 10
     line_height          = 0
     markup               = full
     format               = "<b>%s</b>\n%b"
