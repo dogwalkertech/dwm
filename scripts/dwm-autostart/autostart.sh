@@ -3,7 +3,6 @@
 gnome="org.gnome.desktop.interface"
 
 # Normal Autostart
-light-locker &
 picom &
 xwallpaper --zoom ~/.local/share/dwm-and-hypr/assets/default-bg
 
