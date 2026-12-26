@@ -1,6 +1,9 @@
 --- INPUT ---
 
 hl.config({
+    cursor = {
+	no_hardware_cursors = true,
+    },
     input = {
         kb_layout  = "us",
         kb_variant = "",
